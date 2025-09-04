@@ -1,1 +1,2 @@
-print("Hello World")
+navn = input("Hva heter du?: ")
+print(f"Hei {navn}")
